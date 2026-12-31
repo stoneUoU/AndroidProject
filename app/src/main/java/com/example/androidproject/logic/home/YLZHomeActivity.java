@@ -100,14 +100,14 @@ public class YLZHomeActivity extends AppCompatActivity {
 //        String stringExtra = getIntent().getStringExtra("param");
 //        textView2.setText(stringExtra);
 
-        Bundle bundle = getIntent().getExtras();
-        String name = "";
-        String age = "";
-        if (bundle != null) {
-            name = bundle.getString("name", "");
-            age = bundle.getString("age", "");
-        }
-        textView2.setText(name + age);
+//        Bundle bundle = getIntent().getExtras();
+//        String name = "";
+//        String age = "";
+//        if (bundle != null) {
+//            name = bundle.getString("name", "");
+//            age = bundle.getString("age", "");
+//        }
+//        textView2.setText(name + age);
     }
 
     @OnClick({R.id.waitingButton,R.id.toolbarLeftImg,R.id.smsLoginBtn})
